@@ -4,11 +4,11 @@ Welcome to the Custom_OpenWrt-nikki_Rules wiki!
 
 确认你固件的防火墙是firewall4(nftables)才行！
 
-```
+```bash
 opkg list-installed | grep firewall
 ```
 
-```
+```bash
 apk info | grep firewall
 ```
 
@@ -28,7 +28,7 @@ apk info | grep firewall
 
 仓库模板地址如下：
 
-[Aethersailor/Custom_OpenClash_Rules/Custom_Clash.ini](https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/cfg/Custom_Clash.ini)
+[Aethersailor/Custom_OpenClash_Rules/Custom_Clash.ini](https://api.asailor.org/Custom_OpenClash_Rules/main/cfg/Custom_Clash.ini)
 
 # Openwrt-Nikki下载地址：
 
@@ -46,7 +46,7 @@ apk info | grep firewall
 
 > [!NOTE]
 > **声明事项：**
->
+> 
 > - wiki设置主要面向使用`openwrt主路由拨号`的使用方式，因此wiki的设置仅供参考，实际的设置请以自身的需求出发来更改
 > - wiki设置仅为个人经验的总结性示例，不具权威性，并非 `nikki` 的唯一使用方式。
 > - wiki设置为自用目的，且个人时间有限，只能随缘更新，且鉴于`mihomo内核`更新迭代很快，更多的仍然是去参考`mihomo内核`的wiki:[wiki](https://wiki.metacubex.one/)。
@@ -64,5 +64,5 @@ apk info | grep firewall
   <tbody>
     <tr>
       <td>OpenWrt-nikki 设置方案</td>
-      <td><a href="https://github.com/levi882/Custom_OpenWrt-nikki_Rules/wiki/1.Openwrt%E2%80%90nikki">查看详细内容</a></td>
+      <td><a href="./1.Openwrt-nikki">查看详细内容</a></td>
 </table>
