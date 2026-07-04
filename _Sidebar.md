@@ -1,5 +1,5 @@
 ## 首页
-- [首页](./index)
+- [首页](./Home)
 
 ## 文档
 - [OpenWrt-nikki](./1.Openwrt-nikki)
